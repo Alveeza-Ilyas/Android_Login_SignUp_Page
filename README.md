@@ -1,4 +1,4 @@
-# Mobile-App-Login-SignUp-Page (Android Login Screen UI)
+# Android_Login_SignUp_Page (Login Screen UI)
  
 A modern, responsive, and clean Login / Sign-Up screen UI for Android, built in **Android Studio** using **Java** and **XML**. The project follows Google's **Material Design** guidelines to deliver a smooth user experience.
  
@@ -73,7 +73,7 @@ drawable/
  
 1. Clone the repository:
 ```bash
-   git clone https://github.com/Alveeza-Ilyas/Mobile-App-Login-SignUp-Page
+   git clone https://github.com/Alveeza-Ilyas/Android_Login_SignUp_Page
 ```
 2. Open **Android Studio**.
 3. Select **Open an Existing Project** and choose the cloned folder.
